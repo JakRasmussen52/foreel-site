@@ -15,7 +15,7 @@
 </header>
 <main>
 <h1>Privacy policy</h1>
-<p class="note">Effective 3 December 2026. Applies to the Foreel Fishing game and to this website.</p>
+<p class="note">Effective 30 December 2026. Applies to the Foreel Fishing game and to this website.</p>
 <p class="lead">The short version: you can play without an account, the game has no advertising trackers, and we
 never sell your data.</p>
 
@@ -31,7 +31,8 @@ below applies, none of it leaves your device.</p>
 <li><strong>Gameplay statistics.</strong> Only if you are 16 or over and tap Allow statistics. The game then sends
 gameplay events to Unity Gaming Services Analytics: for example casts, catches, levels, tutorial steps, items bought
 with in-game coins, a completed in-app purchase (the product only, never payment details), the sign-in method you
-used, the age band you chose and the reason the game last closed unexpectedly. They are sent with a random install id
+used, the age band you chose, the reason the game last closed unexpectedly and, if part of the game fails, a short code
+for which part (never the error text). They are sent with a random install id
 Unity creates, your device model and operating system, and Unity works out your approximate country from your IP
 address. No name, email address, advertising id or typed text is sent. If you are signed in, Unity may link the events
 to your player id. Turn statistics off at any time (Menu &gt; Legal &amp; Support &gt; Change my choices): the game
@@ -62,18 +63,30 @@ which you create with an email address or your Google account on Unity's own sig
 <tr><td>Catches good enough for a record board: species, weight, length, tackle, water, fight time, date</td><td>To run the boards and check entries are genuine</td></tr>
 <tr><td>Your best result in a weekly tournament: the score, the species and the time</td><td>To run that week's board</td></tr>
 <tr><td>A count of how often you post, and a short-lived ticket made when you hook a fish</td><td>To stop made-up entries</td></tr>
-<tr><td>A copy of your saved game: when you tap Back up now, and once a day if you switch on Auto backup daily</td><td>So you can restore your progress on another device</td></tr>
+<tr><td>If you break the board rules: a note that your account may not post, or a name we set in place of yours</td><td>To keep the boards fair and the names clean</td></tr>
+<tr><td>A copy of your saved game: when you tap Back up now, and automatically about once a day while you play. From
+version 1.0.8 Auto backup daily is on for signed-in players unless you turn it off (Menu &gt; Account, same row)</td><td>So you can restore your progress on another device</td></tr>
 </table>
 <p>If you use a Unity account, your email address and password are held by Unity for that login, under Unity's own
 privacy policy. We do not receive your password, and we do not show an email address to other players.</p>
-<p>Other players can see your profile name and your board entries. Choose a name that isn't your real one. We don't
+<p>Other players can see your profile name and your board entries. A name is kept for the first account that uses it,
+so no one else can post as you. Choose a name that isn't your real one. We don't
 collect your real name, phone number, contacts, photos or precise location.</p>
 
 <h2>If you buy something in the game</h2>
 <p>Purchases, where a version of the game offers them, are processed by Apple or Google. We never see your card
 details or your Apple or Google account. The game keeps the product and a transaction id on your device, and in your
-account backup if you make one, so nothing is delivered twice. If you allowed gameplay statistics, a completed
-purchase is recorded as an event.</p>
+account backup if you make one, so nothing is delivered twice. When you are online, the game also sends the store's
+receipt for the purchase to our server (Unity Cloud Code), which checks that it is genuine and keeps the product, the
+transaction id and the result of the check with your player id. Your purchase is always delivered first; the check never
+takes it away. If you allowed gameplay statistics, a completed or failed purchase is recorded as an event.</p>
+
+<h2>Game Center</h2>
+<p>On iPhone and iPad, if you are 13 or over, agreed to the first-run screen and are signed in to Game Center, the game
+reports your scores (for example your biggest fish and your level) and achievements to Apple's Game Center
+leaderboards. Apple holds them under its own privacy policy, and other Game Center players can see them. To stop it,
+sign out of Game Center or turn off Foreel Fishing in Settings &gt; Game Center; to have Apple delete that data, use
+Apple's <a href="https://privacy.apple.com">Data and Privacy page</a>.</p>
 
 <h2>What we receive when you contact us</h2>
 <p>If you email support from the game, the message you send includes your device model, operating system version,
@@ -82,13 +95,15 @@ game version and, if you choose Send error report, the error log. You see all of
 <h2>Who else handles your data</h2>
 <ul>
 <li><strong>Unity Technologies</strong> (United States) runs the game's online services for us: Unity Authentication
-(sign-in and the nameless id used to view boards), Cloud Code and Cloud Save (boards, tournaments, account deletion
-and backups), Analytics (gameplay statistics, only with your consent) and Unity's purchasing library (which connects
+(sign-in and the nameless id used to view boards), Cloud Code and Cloud Save (boards, tournaments, purchase checks,
+record-alert push addresses, account deletion and backups), Analytics (gameplay statistics, only with your consent) and Unity's purchasing library (which connects
 the game to the store). Unity stores this data on our behalf under its data processing terms. If you make a Unity
 account, Unity provides that login itself under <a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>.</li>
-<li><strong>Apple</strong> delivers the game, processes purchases, and provides Sign in with Apple and Game Center
-under Apple's own policies. Apple also provides us with anonymous crash and usage reports if you have agreed to share
-those in your device settings.</li>
+<li><strong>Apple</strong> delivers the game, processes purchases, and provides Sign in with Apple, Game Center and
+the Apple Push Notification service (record alerts) under Apple's own policies. Apple also provides us with anonymous
+crash and usage reports if you have agreed to share those in your device settings.</li>
+<li><strong>Google</strong> delivers the game and processes purchases on Android through Google Play, under Google's
+own policies.</li>
 <li><strong>GitHub</strong> hosts this website and the small settings file described below.</li>
 </ul>
 <p>No advertising networks or trackers are used, and the game shows no ads. Data may be stored and processed outside
@@ -105,6 +120,15 @@ game is sent.</p>
 <h2>Notifications</h2>
 <p>Reminders are created on your device, only if you allow them, and never between 9pm and 9am. You can turn them
 off in the game or in your device settings.</p>
+<p><strong>Record alerts (iPhone and iPad, signed-in players).</strong> If you allow notifications and are signed in,
+the game also sends your device's push address (an Apple push notification token, which identifies the app on your
+device, not you) to our server, Unity Gaming Services Cloud Save, kept with your player id. We use it only to tell
+you when another player beats one of your records; the alert never names the other player. Your device's time difference
+from UTC is kept with it, so that no alert is sent between 9pm and 9am where you are. Alerts are delivered by
+Apple's Push Notification service, so Apple handles the token and the alert text, under Apple's privacy policy. The
+push address is kept until you turn reminders off in the game or sign out (either removes it from our server) or
+delete your account; turning notifications off in your device settings stops alerts at once.
+Never for players under 13 and never before you have answered the consent screen.</p>
 
 <h2>Children</h2>
 <p>Foreel Fishing is designed for players 13 and over. If a player tells us they are under 13, the game runs in a
@@ -122,7 +146,7 @@ controls).</p>
 <ul>
 <li><strong>To provide what you ask for</strong> (accounts, boards and tournaments, the nameless id that loads the
 boards, backups, purchases, support replies): performing our agreement with you.</li>
-<li><strong>Gameplay statistics and reminders</strong>: your consent, which you can withdraw at any time in the game
+<li><strong>Gameplay statistics, reminders and record alerts</strong>: your consent, which you can withdraw at any time in the game
 (Menu &gt; Legal &amp; Support &gt; Change my choices) or in your device settings.</li>
 <li><strong>Keeping boards fair and fixing errors</strong>: our legitimate interest in running a working, fair game.</li>
 </ul>
@@ -130,10 +154,14 @@ boards, backups, purchases, support replies): performing our agreement with you.
 <h2>How long we keep it</h2>
 <ul>
 <li>Account data, record-board entries, tournament entries and account backups: until you delete your account. A new
-backup replaces the one before it. Accounts unused for three years may be deleted.</li>
-<li>The nameless id used to view boards: until you use Delete all my data.</li>
+backup replaces the one before it; up to two earlier copies are kept so that you can go back to them, and are deleted
+with the account. Accounts unused for three years may be deleted.</li>
+<li>The nameless id used to view boards: until you use Delete all my data. A nameless id that never signed in and
+has not been used for 12 months is deleted.</li>
 <li>Gameplay statistics: until you turn statistics off or use Delete all my data, when the game asks Unity to delete
 them; otherwise for Unity's standard analytics retention period.</li>
+<li>Purchase checks (product, transaction id, result): until you delete your account.</li>
+<li>The push address for record alerts, and the time difference kept with it: until you turn reminders off, sign out or delete your account.</li>
 <li>Support emails: up to two years.</li>
 </ul>
 

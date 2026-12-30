@@ -1,6 +1,7 @@
 {
   "minVersion": "",
   "latestVersion": "",
+  "latestVersionIos": "1.0.7",
   "storeUrlAndroid": "",
   "storeUrlIos": "https://apps.apple.com/app/id6840941025",
   "maintenance": false,
@@ -9,5 +10,28 @@
   "privacyUrl": "https://foreel.com.au/privacy.html",
   "termsUrl": "https://foreel.com.au/terms.html",
   "news": [],
-  "events": []
+  "events": [
+    {
+      "id": "easter_snapper_2027",
+      "title": "Easter snapper",
+      "body": "Autumn snapper are feeding up before winter. A long weekend at Coromandel.",
+      "start": "2027-03-25T11:00:00Z",
+      "end": "2027-03-30T10:00:00Z",
+      "locationId": "nz_coromandel",
+      "featuredSpeciesId": "nz_snapper",
+      "xpMultiplier": 1.5
+    }
+  ],
+  "challenges": [
+    {
+      "id": "easter_fish_hunt_2027",
+      "start": "2027-03-21T10:00:00Z",
+      "end": "2027-03-28T10:00:00Z",
+      "weekly": true,
+      "kind": "CatchDistinctSpecies",
+      "locationId": "",
+      "target": 0,
+      "rewardScale": 1.5
+    }
+  ]
 }
